@@ -38,4 +38,4 @@ That keeps the load on public systems down and keeps everyone working from the s
 - New to GitHub? Ask in an issue and someone will walk you through it. You can also upload a file from
   the GitHub website.
 
-We follow the [code of conduct](CODE_OF_CONDUCT.md). Questions: info@cpuf.org.
+We follow the [code of conduct](https://github.com/phila-urban-future/.github/blob/main/CODE_OF_CONDUCT.md). Questions: info@cpuf.org.

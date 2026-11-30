@@ -18,8 +18,8 @@ decide. If something should not have been published, we remove it first and disc
 - A leaked key, token or password.
 - Personal information that is not part of the public record.
 
-A wrong number or a bad record is not a security problem. Please report those as a
-[data error](../../issues/new/choose).
+A wrong number or a bad record is not a security problem. Please report those with the
+"Data error" form under the repository's Issues tab.
 
 ## Running code from a pull request
 

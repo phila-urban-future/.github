@@ -10,8 +10,8 @@ that others can build on them.
 
 - **Open data and the code that builds it.** Each repository says where its data comes from, how often
   it is refreshed, and how to cite it.
-- **Defaults for every repository:** a [contributing guide](../CONTRIBUTING.md), a
-  [security policy](../SECURITY.md) and a [code of conduct](../CODE_OF_CONDUCT.md).
+- **Defaults for every repository:** a [contributing guide](https://github.com/phila-urban-future/.github/blob/main/CONTRIBUTING.md), a
+  [security policy](https://github.com/phila-urban-future/.github/blob/main/SECURITY.md) and a [code of conduct](https://github.com/phila-urban-future/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## Get involved
 
