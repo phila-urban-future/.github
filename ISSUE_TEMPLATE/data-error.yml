@@ -1,0 +1,27 @@
+name: Data error
+description: Something in our data is wrong or missing.
+labels: ["data-error"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which dataset and record?
+      description: The repository and the file, bill number or row. A link is best.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: What the data says, and why you think it is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it say, and how do you know?
+      description: Please link a source (the official record, a page, a document).
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
